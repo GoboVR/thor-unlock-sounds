@@ -2,11 +2,11 @@
 
 ![License: not set](https://img.shields.io/badge/license-not%20set-lightgrey)
 ![Android](https://img.shields.io/badge/Android-API%2026%2B-3DDC84?logo=android&logoColor=white)
-![Mostly coded by Claude](https://img.shields.io/badge/mostly%20coded%20by-Claude-D97757)
+![AI-assisted](https://img.shields.io/badge/AI--assisted-Claude-D97757)
 ![Last commit](https://img.shields.io/github/last-commit/GoboVR/thor-unlock-sounds)
 
 > [!WARNING]
-> **Mostly coded by Claude.** This project was written mostly by an AI assistant (Claude, not Claude Code) and only lightly reviewed by a human. It is an app that runs in the background and plays sounds, so read the code and test it on your own device before you install it.
+> **AI-assisted.** This project was written with an AI assistant (Claude, not Claude Code) and only lightly reviewed by a human. It is an app that runs in the background and plays sounds, so read the code and test it on your own device before you install it.
 
 Thor Sounds is a small Android app for the AYN Thor that plays a short sound when you unlock the
 screen (`hello.mp3`) and another when the screen turns off (`bye.mp3`). It is an Android app
