@@ -41,8 +41,8 @@ same names, then push or run the workflow again.
 Download from the [latest release](https://github.com/GoboVR/thor-unlock-sounds/releases/latest):
 
 - **ThorSounds-magisk-v1.0.zip**: Magisk module that installs the app as a system app
-  (`/system/priv-app/ThorSounds`). Use this one on the Thor. Apps in `/data` are not reliably
-  started at boot and screen events on this device, which is why the module exists.
+  (`/system/priv-app/ThorSounds`). Use this one on the Thor: the app only works as a system app there
+  (it does not work as a normal user app).
 - **ThorSounds-v1.0.apk**: the plain app, for a normal sideload (it runs as a user app).
 
 To install the module: open Magisk, go to Modules, choose **Install from storage**, pick the zip,
