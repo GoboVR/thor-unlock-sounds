@@ -52,4 +52,5 @@ Building the APK yourself: see Build above (the release APK is the debug build f
 
 ## Status
 
-Small, personal project. Licensed under the MIT License (see `LICENSE`). The hello and bye sound files are included in the repo.
+Small, personal project. Licensed under the MIT License (see `LICENSE`). The hello and bye sounds (`hello.mp3`, `bye.mp3`) are from Mario games. They are not part of the
+MIT license: they belong to their original owner (Nintendo), so check that you may use them before you share a build.
