@@ -1,6 +1,6 @@
 # thor-unlock-sounds
 
-![License: not set](https://img.shields.io/badge/license-not%20set-lightgrey)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Android](https://img.shields.io/badge/Android-API%2026%2B-3DDC84?logo=android&logoColor=white)
 ![AI-assisted](https://img.shields.io/badge/AI--assisted-Claude-D97757)
 ![Last commit](https://img.shields.io/github/last-commit/GoboVR/thor-unlock-sounds)
@@ -52,5 +52,4 @@ Building the APK yourself: see Build above (the release APK is the debug build f
 
 ## Status
 
-Small, personal project. There is no license file yet, so the code is not open for reuse until one is
-added. Hello and bye sound files are included in the repo.
+Small, personal project. Licensed under the MIT License (see `LICENSE`). The hello and bye sound files are included in the repo.
